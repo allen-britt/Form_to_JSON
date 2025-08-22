@@ -1,0 +1,14 @@
+VIRGINIA DRIVER'S LICENSE
+
+License Number: VA12345678
+Name: DOE, JOHN A
+Address: 123 MAIN ST, ANYTOWN, VA 12345
+Date of Birth: 01/15/1985
+Issue Date: 01/15/2023
+Expiration: 01/15/2031
+Class: D
+Restrictions: B - Corrective Lenses
+Endorsements: NONE
+Organ Donor: YES
+
+THIS IS A SAMPLE DOCUMENT FOR TESTING PURPOSES ONLY
